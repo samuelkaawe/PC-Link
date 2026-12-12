@@ -1,0 +1,3 @@
+      - name: Preparar arquivo Android
+        run: |
+          cp "Link Windroid.py" main.py
