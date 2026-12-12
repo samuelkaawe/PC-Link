@@ -1,0 +1,4 @@
+
+      - name: Compilar EXE
+        run: |
+          pyinstaller --noconfirm --clean --onefile --windowed --name "Link_WD" --collect-all kivy "Link Windroid.py"
