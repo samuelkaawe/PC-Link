@@ -1,0 +1,6 @@
+<resources>
+    <color name="lanlink_background">#0B0D10</color>
+    <color name="lanlink_surface">#14181F</color>
+    <color name="lanlink_primary">#ED1C24</color>
+    <color name="lanlink_secondary">#FF5A1F</color>
+</resources>
