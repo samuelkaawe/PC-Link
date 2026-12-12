@@ -1,0 +1,16 @@
+      - name: Verificar arquivos
+        run: |
+          pwd
+          ls -la
+          test -f buildozer.spec || {
+            echo "ERRO: buildozer.spec nao encontrado!"
+            exit 1
+          }
+          test -f main.py || {
+            echo "ERRO: main.py nao encontrado!"
+            exit 1
+          }
+
+      - name: Compilar APK
+        run: |
+          buildozer -v android debug
